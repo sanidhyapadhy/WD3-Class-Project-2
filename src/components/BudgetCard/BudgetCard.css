@@ -1,0 +1,87 @@
+.budget-card-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-xl);
+}
+
+/* Circular progress ring */
+.budget-ring {
+  position: relative;
+  width: 180px;
+  height: 180px;
+}
+
+.budget-ring svg {
+  transform: rotate(-90deg);
+}
+
+.budget-ring-bg {
+  fill: none;
+  stroke: rgba(99, 102, 241, 0.1);
+  stroke-width: 10;
+}
+
+.budget-ring-fill {
+  fill: none;
+  stroke-width: 10;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s ease, stroke 0.3s ease;
+}
+
+.budget-ring-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.budget-ring-percentage {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.budget-ring-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Budget stats below the ring */
+.budget-stats {
+  display: flex;
+  gap: var(--spacing-xl);
+  text-align: center;
+}
+
+.budget-stat-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.budget-stat-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.budget-stat-value.spent {
+  color: var(--accent-expense);
+}
+
+.budget-stat-value.remaining {
+  color: var(--accent-income);
+}
+
+.budget-stat-value.over {
+  color: var(--accent-expense);
+}
+
+@media (max-width: 600px) {
+  .budget-stats {
+    flex-direction: column;
+    gap: var(--spacing-md);
+  }
+}

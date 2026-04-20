@@ -1,0 +1,19 @@
+.chart-container {
+  padding: var(--spacing-lg);
+}
+
+.chart-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.recharts-text {
+  fill: var(--text-secondary) !important;
+  font-size: 0.75rem;
+}
+
+.recharts-cartesian-grid line {
+  stroke: rgba(99, 102, 241, 0.08) !important;
+}

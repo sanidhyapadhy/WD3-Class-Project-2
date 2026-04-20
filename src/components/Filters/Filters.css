@@ -1,0 +1,88 @@
+.filters-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+/* Type toggle buttons */
+.filter-type-group {
+  display: flex;
+  gap: 0;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.filter-type-btn {
+  padding: 8px 16px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: none;
+  border-right: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+
+.filter-type-btn:last-child {
+  border-right: none;
+}
+
+.filter-type-btn:hover {
+  background: rgba(99, 102, 241, 0.05);
+}
+
+.filter-type-btn.active {
+  background: var(--accent-primary);
+  color: white;
+}
+
+/* Category & Sort dropdowns */
+.filter-select {
+  padding: 8px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.filter-select:focus {
+  border-color: var(--accent-primary);
+}
+
+/* Date range inputs */
+.filter-date-group {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.filter-date-group input[type="date"] {
+  padding: 8px 10px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.filter-date-group input[type="date"]:focus {
+  border-color: var(--accent-primary);
+}
+
+.filter-date-group span {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 600px) {
+  .filters-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
